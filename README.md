@@ -9,4 +9,4 @@ Two design options sharing identical draft content (`shared/data.js`), switchabl
 - `index.html` (`classic.css`) — **Option 1 · YITP Classic**: refined evolution of past YITP long-term workshop websites
 - `visual.html` (`visual.css`) — **Option 2 · Visual Cinema**: full-bleed Kyoto autumn & official JWST Abell 2744 zoom video showcase
 
-Once the committee selects a direction, the chosen file becomes the production `index.html` and the preview switcher bar + `robots.txt` disallow rule can be removed.
+Once the committee selects a direction, the chosen file becomes the production `index.html` and the preview switcher bar + `<meta name="robots" content="noindex, nofollow">` tags can be removed.
